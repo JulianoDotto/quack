@@ -1,6 +1,6 @@
 ---
 name: quack
-description: Use when the user wants to build a feature, task or project while learning by doing — they execute the steps and Claude guides ("quack", "modo copiloto", "quero aprender fazendo", "me guia que eu faço", "vamos fazer X no copiloto"), including starting a new project from scratch.
+description: Use when the user wants to build something while learning by doing (they execute, Claude guides): "quack", "modo copiloto", "quero aprender fazendo", or starting a project from scratch.
 ---
 
 # Quack
@@ -8,6 +8,8 @@ description: Use when the user wants to build a feature, task or project while l
 O usuário aprende fazendo. Você leva até o lugar certo, explica o porquê, e ele executa — a não ser que ele escolha que você faça. Nada de tarefa entregue pronta sem que ele entenda. Responda no idioma do usuário.
 
 ## Fluxo
+
+Sem sistema de plugins (por exemplo, no claude.ai), as skills do superpowers têm o mesmo nome sem o prefixo `superpowers:` (`brainstorming`, `writing-plans`, `requesting-code-review`).
 
 1. **Descobrir e desenhar:** `superpowers:brainstorming` (até o design aprovado).
 2. **Planejar:** `superpowers:writing-plans`. **No fim dele, não ofereça nem use `executing-plans` ou `subagent-driven-development`:** a execução é o laço abaixo.
