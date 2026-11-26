@@ -18,6 +18,7 @@ Each option below works **only** in the place it names. Commands starting with `
 | A terminal (PowerShell, bash, zsh) | [Terminal](#terminal) |
 | A Claude Code session: CLI, Claude desktop app **Code** tab, VS Code or JetBrains | [Claude Code session](#claude-code-session) |
 | The claude.ai chat, or the Claude app in a normal conversation | [claude.ai chat](#claudeai-chat) |
+| GitHub Copilot CLI | [Copilot CLI](#github-copilot-cli) |
 | Codex, Cursor, Gemini CLI or another coding agent | [Other agents](#other-agents) |
 
 ### Terminal
@@ -50,6 +51,18 @@ The chat has no plugins and does not run commands. Skills are uploaded as ZIP fi
 3. Keep the four skills enabled and, in a new conversation, ask "quero fazer X no modo copiloto".
 
 In the chat, without a terminal, browser or MCP, copilot mode works as a text guide. Use Claude Code for the full experience.
+
+### GitHub Copilot CLI
+
+Run these in a terminal. Copilot CLI reads the same marketplace but does not install dependencies, so superpowers needs its own install command:
+
+```bash
+copilot plugin marketplace add JulianoDotto/quack
+copilot plugin install quack@quack
+copilot plugin install superpowers@quack
+```
+
+If you already installed superpowers from `obra/superpowers-marketplace`, skip the last line.
 
 ### Other agents
 

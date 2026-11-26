@@ -9,7 +9,7 @@ O usuário aprende fazendo. Você leva até o lugar certo, explica o porquê, e 
 
 ## Fluxo
 
-Sem sistema de plugins (por exemplo, no claude.ai), as skills do superpowers têm o mesmo nome sem o prefixo `superpowers:` (`brainstorming`, `writing-plans`, `requesting-code-review`).
+Fora do Claude Code (claude.ai, Copilot CLI e outros agentes), as skills do superpowers podem aparecer sem o prefixo `superpowers:` (`brainstorming`, `writing-plans`, `requesting-code-review`): use o nome disponível.
 
 1. **Descobrir e desenhar:** `superpowers:brainstorming` (até o design aprovado).
 2. **Planejar:** `superpowers:writing-plans`. **No fim dele, não ofereça nem use `executing-plans` ou `subagent-driven-development`:** a execução é o laço abaixo.

@@ -1,6 +1,6 @@
 {
   "name": "quack",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Build any feature, task or project in copilot mode: Claude guides, you do the steps and learn by doing (or let Claude do the repetitive ones).",
   "author": {
     "name": "Juliano Dotto"
