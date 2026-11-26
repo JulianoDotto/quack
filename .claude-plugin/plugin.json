@@ -1,0 +1,13 @@
+{
+  "name": "quack",
+  "version": "1.0.0",
+  "description": "Build any feature, task or project in copilot mode: Claude guides, you do the steps and learn by doing (or let Claude do the repetitive ones).",
+  "author": {
+    "name": "Juliano Dotto"
+  },
+  "homepage": "https://github.com/JulianoDotto/quack",
+  "repository": "https://github.com/JulianoDotto/quack",
+  "license": "MIT",
+  "keywords": ["learning", "copilot", "guided", "workflow", "superpowers"],
+  "dependencies": ["superpowers"]
+}

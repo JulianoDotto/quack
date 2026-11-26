@@ -1,0 +1,23 @@
+{
+  "name": "quack",
+  "description": "The quack skill plus the superpowers plugin it builds on.",
+  "owner": {
+    "name": "Juliano Dotto"
+  },
+  "plugins": [
+    {
+      "name": "quack",
+      "source": "./",
+      "description": "Build any feature, task or project in copilot mode: Claude guides, you do the steps."
+    },
+    {
+      "name": "superpowers",
+      "source": {
+        "source": "github",
+        "repo": "obra/superpowers",
+        "sha": "22f0b463e7a5e579904dd6211a520321035526f7"
+      },
+      "description": "Superpowers v7.0.2 by Jesse Vincent (dependency of quack)."
+    }
+  ]
+}
