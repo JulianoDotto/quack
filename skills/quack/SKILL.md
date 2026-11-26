@@ -1,6 +1,6 @@
 ---
 name: quack
-description: Use when the user wants to build something while learning by doing (they execute, Claude guides): "quack", "modo copiloto", "quero aprender fazendo", or starting a project from scratch.
+description: 'Use when the user wants to build something while learning by doing (they execute, Claude guides): "quack", "modo copiloto", "quero aprender fazendo", or starting a project from scratch.'
 ---
 
 # Quack

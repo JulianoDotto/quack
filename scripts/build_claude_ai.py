@@ -59,12 +59,22 @@ guia em texto. Para a experiência completa, use o Claude Code.
 
 def description_of(skill_md: Path) -> str:
     match = re.search(r"^description:\s*(.*)$", skill_md.read_text(encoding="utf-8"), re.M)
-    return match.group(1).strip().strip('"') if match else ""
+    return match.group(1).strip().strip("'\"") if match else ""
+
+
+def check_frontmatter(skill_md: Path) -> None:
+    """Strict YAML (Copilot CLI, claude.ai) rejects ': ' or ' #' in an unquoted value."""
+    for line in skill_md.read_text(encoding="utf-8").split("---")[1].strip().splitlines():
+        key, _, value = line.partition(":")
+        value = value.strip()
+        if value and value[0] not in "'\"" and (": " in value or " #" in value):
+            sys.exit(f"{skill_md}: quote the value of '{key}' (it has ': ' or ' #')")
 
 
 def set_description(skill_md: Path, text: str) -> None:
     content = skill_md.read_text(encoding="utf-8")
-    content = re.sub(r"^description:.*$", f"description: {text}", content, count=1, flags=re.M)
+    quoted = "'" + text.replace("'", "''") + "'"
+    content = re.sub(r"^description:.*$", lambda _: f"description: {quoted}", content, count=1, flags=re.M)
     skill_md.write_text(content, encoding="utf-8", newline="\n")
 
 
@@ -91,6 +101,7 @@ def main() -> None:
 
     OUT.mkdir(parents=True)
     for folder in sorted(staging.iterdir()):
+        check_frontmatter(folder / "SKILL.md")
         description = description_of(folder / "SKILL.md")
         if len(description) > MAX_DESCRIPTION:
             sys.exit(f"{folder.name}: description has {len(description)} characters (max {MAX_DESCRIPTION})")
